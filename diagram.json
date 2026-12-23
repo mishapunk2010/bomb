@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "author": "me",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-pi-pico",
+      "id": "pico",
+      "top": -62.45,
+      "left": -197.8,
+      "rotate": 180,
+      "attrs": { "builder": "pico-sdk" }
+    },
+    {
+      "type": "wokwi-lcd1602",
+      "id": "lcd1",
+      "top": -137.6,
+      "left": -80.8,
+      "attrs": { "pins": "i2c" }
+    },
+    {
+      "type": "wokwi-membrane-keypad",
+      "id": "keypad1",
+      "top": 17.2,
+      "left": -38.1,
+      "attrs": { "columns": "3" }
+    }
+  ],
+  "connections": [
+    [ "pico:GP0", "$serialMonitor:RX", "", [] ],
+    [ "pico:GP1", "$serialMonitor:TX", "", [] ],
+    [ "lcd1:GND", "pico:GND.4", "black", [ "h-38.4", "v67.2" ] ],
+    [ "lcd1:VCC", "pico:3V3", "red", [ "h-144", "v0.1" ] ],
+    [ "pico:GP6", "keypad1:C4", "blue", [ "v-8", "h0" ] ],
+    [ "pico:GP7", "keypad1:C3", "blue", [ "h9.6", "v384", "h211.1" ] ],
+    [ "pico:GP8", "keypad1:C2", "blue", [ "h19.2", "v384", "h192" ] ],
+    [ "pico:GP9", "keypad1:C1", "blue", [ "h28.8", "v384", "h182.5" ] ],
+    [ "pico:GP10", "keypad1:R4", "purple", [ "h48", "v393.6", "h143.95" ] ],
+    [ "pico:GP11", "keypad1:R3", "purple", [ "h57.6", "v393.6", "h124.85" ] ],
+    [ "pico:GP12", "keypad1:R2", "purple", [ "h67.2", "v393.6", "h105.5" ] ],
+    [ "pico:GP13", "keypad1:R1", "purple", [ "h76.8", "v393.6", "h86.4" ] ],
+    [ "lcd1:SDA", "pico:GP16", "green", [ "h-124.8", "v29" ] ],
+    [ "lcd1:SCL", "pico:GP17", "green", [ "h-134.4", "v29.1" ] ]
+  ],
+  "dependencies": {}
+}

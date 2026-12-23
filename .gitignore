@@ -1,0 +1,5 @@
+build/
+.cache/
+.vscode/
+shell.nix
+pico_sdk_import.cmake
