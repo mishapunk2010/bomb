@@ -24,7 +24,8 @@
       "top": 17.2,
       "left": -38.1,
       "attrs": { "columns": "3" }
-    }
+    },
+    { "type": "wokwi-led", "id": "led1", "top": -90, "left": -92.2, "attrs": { "color": "red" } }
   ],
   "connections": [
     [ "pico:GP0", "$serialMonitor:RX", "", [] ],
@@ -40,7 +41,9 @@
     [ "pico:GP12", "keypad1:R2", "purple", [ "h67.2", "v393.6", "h105.5" ] ],
     [ "pico:GP13", "keypad1:R1", "purple", [ "h76.8", "v393.6", "h86.4" ] ],
     [ "lcd1:SDA", "pico:GP16", "green", [ "h-124.8", "v29" ] ],
-    [ "lcd1:SCL", "pico:GP17", "green", [ "h-134.4", "v29.1" ] ]
+    [ "lcd1:SCL", "pico:GP17", "green", [ "h-134.4", "v29.1" ] ],
+    [ "led1:A", "pico:GP14", "green", [ "h-57.6" ] ],
+    [ "pico:GND.4", "led1:C", "black", [ "h0" ] ]
   ],
   "dependencies": {}
 }
