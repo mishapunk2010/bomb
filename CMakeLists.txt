@@ -1,5 +1,4 @@
 cmake_minimum_required(VERSION 3.13)
-
 include(pico_sdk_import.cmake)
 project(bomb C CXX ASM)
 
@@ -20,8 +19,9 @@ target_include_directories(bomb PRIVATE
 
 target_link_libraries(bomb
     pico_stdlib
-    hardware_timer
     hardware_i2c
+    hardware_timer
+    hardware_gpio
 )
 
 pico_add_extra_outputs(bomb)

@@ -3,10 +3,10 @@
     Repo source https://github.com/hhoswaldo/pico-keypad4x4
 */
 
-#ifdef PICO_KEYPAD4X3_H
-#define PICO_KEYPAD4X3_H
+#ifndef PICO_KEYPAD3X4_H
+#define PICO_KEYPAD3X4_H
 
-#include <pico/stdlib>
+#include "pico/stdlib.h"
 #include "hardware/timer.h"
 
 void pico_keypad_init(uint columns[3], uint rows[4], char matrix_val[12]);
