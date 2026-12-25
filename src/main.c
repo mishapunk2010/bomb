@@ -62,7 +62,7 @@ int main() {
 
     char num[20];
     if(strtol(buf, NULL, 10) == password) {
-        for(int n = 1; n > 0; n--) {
+        for(int n = 10; n > 0; n--) {
             lcd_set_cursor_pos(&my_lcd, 1, 0);
             snprintf(num, sizeof(num), "%2d", n);
             lcd_string(&my_lcd, num);
